@@ -1,2 +1,2 @@
-# Explainable-AI-XAI-
+# Explainable AI
 Interpretable ML models using SHAP, LIME, and counterfactual explanations
